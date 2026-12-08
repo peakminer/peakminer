@@ -840,8 +840,6 @@ The comma list is accepted by every `--gpu-*` flag below.
                           Off when not given
 ```
 
-> ⚠️ The voltage flags are operator settings, never automatic: nothing changes unless you type one, and the miner never reads a hashrate to pick a voltage. Setting a voltage has been confirmed on hardware only on RTX 4070 and RTX 5070 under Linux, and `--gpu-vdd-probe` / `--gpu-vdd-keep-core` have not been tried on any card yet, so prove them on one rig you can reach before using them across a fleet.
-
 Example, core +150 MHz, memory +1200 MHz, 70% power, pause at 70 °C (resume at 60 °C), applied to every GPU:
 
 ```bash
