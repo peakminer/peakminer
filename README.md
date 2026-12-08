@@ -788,6 +788,8 @@ OC bench:
 
 ## Overclocking & temperature limits
 
+**Not sure what to set?** Look up your card on [PeakMiner OC Bench](https://oc.peakminer.org), lists overclock settings for each GPU model, with the hashrate and power draw other miners measured when they ran the same settings on the same card and copy the clocks and power limit.
+
 PeakMiner can apply clock/power offsets, drive the fans (fixed duty or closed-loop on a target temperature), and protect cards with temperature limits, with no external OC tool needed. There are three ways to aim a setting at a card:
 
 - **One value for every GPU:** `--gpu-core 150`.
